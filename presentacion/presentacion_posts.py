@@ -1,4 +1,6 @@
-from prettytable import PrettyTable
+"""Interfaz de usuario para las operaciones disponibles sobre posts."""
+
+from prettytable import PrettyTable, HRuleStyle
 
 from negocio.negocio_posts import get_posts, get_post_by_id, post_posts, update_post, delete_post
 

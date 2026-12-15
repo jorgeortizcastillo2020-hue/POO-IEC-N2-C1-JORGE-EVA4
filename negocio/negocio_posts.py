@@ -1,5 +1,10 @@
+"""Operaciones de negocio para el recurso posts de JSONPlaceholder."""
+
 import requests
 from prettytable import PrettyTable
+
+from auxiliares.urls import posts_url
+
 
 def _respuesta_exitosa(respuesta):
     """Indica si el código HTTP corresponde a una respuesta exitosa."""
