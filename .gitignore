@@ -1,6 +1,13 @@
-auxiliares/__pycache__/__init__.cpython-315.pyc
-auxiliares/__pycache__/mensajes.cpython-315.pyc
-auxiliares/__pycache__/urls.cpython-315.pyc
-presentacion/__pycache__/__init__.cpython-315.pyc
-presentacion/__pycache__/menu.cpython-315.pyc
-auxiliares/__pycache__/data_app.cpython-315.pyc
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
